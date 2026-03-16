@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "34LYzihhALw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\NotepadClone1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\spama\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.142\\microsoft.xaml.behaviors.wpf.1.1.142.nupkg.sha512"
+  ],
+  "logs": []
+}

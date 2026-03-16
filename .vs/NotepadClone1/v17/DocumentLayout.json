@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|c:\\users\\spama\\onedrive\\desktop\\notepadclone1\\notepadclone1\\viewmodels\\findreplaceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|solutionrelative:notepadclone1\\viewmodels\\findreplaceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|c:\\users\\spama\\onedrive\\desktop\\notepadclone1\\notepadclone1\\viewmodels\\filesystemitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|solutionrelative:notepadclone1\\viewmodels\\filesystemitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|c:\\users\\spama\\onedrive\\desktop\\notepadclone1\\notepadclone1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|solutionrelative:notepadclone1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|c:\\users\\spama\\onedrive\\desktop\\notepadclone1\\notepadclone1\\views\\findreplacewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|solutionrelative:notepadclone1\\views\\findreplacewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|c:\\users\\spama\\onedrive\\desktop\\notepadclone1\\notepadclone1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{58B3B571-BFCE-489C-8CC1-27AB9D5D5E88}|NotepadClone1\\NotepadClone1.csproj|solutionrelative:notepadclone1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FindReplaceViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\ViewModels\\FindReplaceViewModel.cs",
+              "RelativeDocumentMoniker": "NotepadClone1\\ViewModels\\FindReplaceViewModel.cs",
+              "ToolTip": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\ViewModels\\FindReplaceViewModel.cs",
+              "RelativeToolTip": "NotepadClone1\\ViewModels\\FindReplaceViewModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T14:51:55.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileSystemItemViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\ViewModels\\FileSystemItemViewModel.cs",
+              "RelativeDocumentMoniker": "NotepadClone1\\ViewModels\\FileSystemItemViewModel.cs",
+              "ToolTip": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\ViewModels\\FileSystemItemViewModel.cs",
+              "RelativeToolTip": "NotepadClone1\\ViewModels\\FileSystemItemViewModel.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAIA6wDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T00:46:49.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FindReplaceWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\Views\\FindReplaceWindow.xaml",
+              "RelativeDocumentMoniker": "NotepadClone1\\Views\\FindReplaceWindow.xaml",
+              "ToolTip": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\Views\\FindReplaceWindow.xaml",
+              "RelativeToolTip": "NotepadClone1\\Views\\FindReplaceWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T20:40:43.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "NotepadClone1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\MainWindow.xaml",
+              "RelativeToolTip": "NotepadClone1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T17:40:44.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NotepadClone1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\spama\\OneDrive\\Desktop\\NotepadClone1\\NotepadClone1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "NotepadClone1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T17:40:42.579Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

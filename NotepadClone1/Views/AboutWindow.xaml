@@ -1,0 +1,59 @@
+<Window x:Class="NotepadClone1.Views.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="About NotepadClone1"
+        Height="250" Width="420"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="#1E1E2E"
+        Foreground="White">
+
+    <Window.Resources>
+        <Style x:Key="InfoLabel" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#CDD6F4"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,4,0,4"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+        </Style>
+    </Window.Resources>
+
+    <Border Margin="20" CornerRadius="8">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="NotepadClone1"
+                       FontSize="22" FontWeight="Bold"
+                       Foreground="#CBA6F7"
+                       FontFamily="Segoe UI"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,16"/>
+
+            <TextBlock Style="{StaticResource InfoLabel}"
+                       HorizontalAlignment="Center">
+                <Run Text="Student: " FontWeight="SemiBold"/>
+                <Run Text="Flutur Andra"/>
+            </TextBlock>
+
+            <TextBlock Style="{StaticResource InfoLabel}"
+                       HorizontalAlignment="Center">
+                <Run Text="Group: " FontWeight="SemiBold"/>
+                <Run Text="Grupa 10LF341"/>
+            </TextBlock>
+
+            <TextBlock Style="{StaticResource InfoLabel}"
+                       HorizontalAlignment="Center"
+                       Margin="0,8,0,0">
+                <Run Text="Email: " FontWeight="SemiBold"/>
+                <Hyperlink Command="{Binding OpenUrlCommand}"
+                           CommandParameter="mailto:andra.flutur@student.unitbv.ro"
+                           Foreground="#89B4FA">
+                    andra.flutur@student.unitbv.ro
+                </Hyperlink>
+            </TextBlock>
+
+            <Button Content="Close" Width="100" Margin="0,20,0,0"
+                    Command="{Binding CloseCommand}"
+                    Background="#313244" Foreground="White"
+                    BorderThickness="0" Padding="8,4"
+                    Cursor="Hand" FontFamily="Segoe UI"/>
+        </StackPanel>
+    </Border>
+</Window>

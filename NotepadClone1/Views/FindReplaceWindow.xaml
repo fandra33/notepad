@@ -1,0 +1,101 @@
+<Window x:Class="NotepadClone1.Views.FindReplaceWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Find / Replace"
+        Height="{Binding WindowHeight}" Width="{Binding WindowWidth, Mode=TwoWay}"
+        Top="{Binding Top, Mode=TwoWay}" Left="{Binding Left, Mode=TwoWay}"
+        WindowStartupLocation="Manual"
+        ResizeMode="CanResize"
+        Background="#1E1E2E"
+        Foreground="White"
+        ShowInTaskbar="False">
+
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+        
+        <Style TargetType="TextBox">
+            <Setter Property="Background" Value="#313244"/>
+            <Setter Property="Foreground" Value="#CDD6F4"/>
+            <Setter Property="BorderBrush" Value="#45475A"/>
+            <Setter Property="CaretBrush" Value="White"/>
+            <Setter Property="Padding" Value="6,4"/>
+            <Setter Property="FontFamily" Value="Consolas"/>
+            <Setter Property="FontSize" Value="13"/>
+        </Style>
+        <Style TargetType="Label">
+            <Setter Property="Foreground" Value="#A6ADC8"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontSize" Value="13"/>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#313244"/>
+            <Setter Property="Foreground" Value="#CDD6F4"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="12,6"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#45475A"/>
+                </Trigger>
+                <Trigger Property="IsEnabled" Value="False">
+                    <Setter Property="Foreground" Value="#585B70"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style TargetType="CheckBox">
+            <Setter Property="Foreground" Value="#A6ADC8"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Margin="0,0,0,10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="90"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Label Content="Find:" VerticalAlignment="Center"/>
+            <TextBox x:Name="SearchBox" Grid.Column="1" Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"/>
+        </Grid>
+
+        <Grid Grid.Row="1" Margin="0,0,0,10" Visibility="{Binding IsReplaceVisible, Converter={StaticResource BoolToVis}}">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="90"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Label Content="Replace:" VerticalAlignment="Center"/>
+            <TextBox Grid.Column="1" Text="{Binding ReplaceText, UpdateSourceTrigger=PropertyChanged}"/>
+        </Grid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,12">
+            <CheckBox Content="Case sensitive" Margin="0,0,20,0" IsChecked="{Binding IsCaseSensitive}"/>
+            <TextBlock Foreground="#89B4FA" FontFamily="Segoe UI" FontSize="13" VerticalAlignment="Center">
+                <Run Text="Scope: "/>
+                <Run Text="{Binding ScopeLabel, Mode=OneWay}" Foreground="#CBA6F7"/>
+            </TextBlock>
+        </StackPanel>
+
+        <TextBlock Grid.Row="3"
+                   Text="{Binding ResultText}"
+                   Foreground="{Binding ResultColor}"
+                   FontFamily="Segoe UI" FontSize="12"
+                   VerticalAlignment="Top" TextWrapping="Wrap"/>
+
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Find Prev" Margin="0,0,8,0" Command="{Binding FindPrevCommand}"/>
+            <Button Content="Find Next" Margin="0,0,8,0" Command="{Binding FindNextCommand}"/>
+            <Button Content="Replace" Margin="0,0,8,0" Command="{Binding ReplaceCommand}" Visibility="{Binding IsReplaceVisible, Converter={StaticResource BoolToVis}}"/>
+            <Button Content="Replace All" Margin="0,0,8,0" Command="{Binding ReplaceAllCommand}" Visibility="{Binding IsReplaceVisible, Converter={StaticResource BoolToVis}}"/>
+            <Button Content="Close" Command="{Binding CloseCommand}"/>
+        </StackPanel>
+    </Grid>
+</Window>
