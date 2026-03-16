@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NotepadClone1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8cd394846537716dde28c6774453c2d7382bdde")]
 [assembly: System.Reflection.AssemblyProductAttribute("NotepadClone1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NotepadClone1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

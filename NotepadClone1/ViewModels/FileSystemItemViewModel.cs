@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.IO;
 using System.Runtime.CompilerServices;
+using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Input;
 using NotepadClone1.Commands;
@@ -112,18 +113,20 @@ namespace NotepadClone1.ViewModels
             catch { }
         }
 
-        private void ExecuteCopyPath()
+        private async void ExecuteCopyPath()
         {
+            // Clipboard operations can fail if another process has it open.
+            // Retry a few times with a small delay without blocking the UI thread.
             for (int i = 0; i < 10; i++)
             {
                 try
                 {
-                    System.Windows.Clipboard.SetDataObject(_model.FullPath, copy: true);
+                    Clipboard.SetText(_model.FullPath);
                     return;
                 }
                 catch (System.Runtime.InteropServices.COMException)
                 {
-                    System.Threading.Thread.Sleep(50);
+                    await Task.Delay(50);
                 }
             }
         }
